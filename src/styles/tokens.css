@@ -1,0 +1,74 @@
+:root {
+  /* ==========================================================================
+     PASTEL PINK 16-BIT RPG DESIGN TOKENS (WCAG AA/AAA Contrast Verified)
+     ========================================================================== */
+  --color-bg: #fff7fa; /* Soft Sakura Ivory (canvas) */
+  --color-bg-grid: #fde8f0; /* Subtle pixel background grid line */
+  --color-surface: #ffffff; /* Pure cloud panel */
+  --color-blush: #ffeaf2; /* Pastel blossom surface */
+  --color-blush-mid: #fcd5e5; /* Soft ribbon highlight */
+  --color-blush-deep: #f8bdd4; /* Pastel shadow & active pill fill */
+
+  /* Typography Colors */
+  --color-ink: #3a1829; /* Deep plum berry (~13:1 on #fff7fa) */
+  --color-ink-muted: #6b3b54; /* Dusty berry (~8:1 on #fff7fa) */
+  --color-ink-subtle: #804a66; /* Metadata/eyebrow berry (~5.9:1 on #fff7fa) */
+
+  /* Brand & RPG Accents */
+  --color-pink-pastel: #f9a8d4; /* Primary pastel sakura fill (use with --color-ink) */
+  --color-pink-soft: #f472b6; /* Mid sakura accent */
+  --color-rose-vivid: #be185d; /* High-contrast rose (>5.8:1 with white text or on ivory) */
+  --color-rose-hover: #9d174d; /* Deeper berry rose for hover/active */
+
+  /* Supporting RPG Status Colors (Pastel + High Contrast Ink) */
+  --color-mint-bg: #d1fae5;
+  --color-mint-ink: #065f46;
+  --color-mint-bar: #34d399;
+
+  --color-lavender-bg: #ede9fe;
+  --color-lavender-ink: #5b21b6;
+  --color-lavender-bar: #a78bfa;
+
+  --color-gold-bg: #fef3c7;
+  --color-gold-ink: #92400e;
+  --color-gold-bar: #fbbf24;
+
+  --color-sky-bg: #e0f2fe;
+  --color-sky-ink: #075985;
+
+  --color-danger-bg: #ffe4e6;
+  --color-danger-ink: #9f1239;
+
+  /* Borders & Pixel Shadows */
+  --color-border: #3a1829; /* Crisp RPG outline */
+  --color-border-soft: #e6b3c8; /* Editorial hairline divider inspired by reference */
+  --color-shadow: #e598b8; /* Crisp hard pastel pixel offset shadow */
+  --color-shadow-dark: #3a1829; /* Strong arcade button shadow */
+
+  /* Typography Families */
+  --font-display: 'Press Start 2P', monospace;
+  --font-ui: 'Silkscreen', monospace;
+  --font-body: 'VT323', monospace;
+
+  /* Spacing Scale (4px/8px rhythm) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 88px;
+
+  /* Container & Layout */
+  --container-max: 1120px;
+  --nav-height: 72px;
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-widget: 80;
+  --z-modal: 120;
+  --z-toast: 160;
+}
